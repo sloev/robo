@@ -1,16 +1,7 @@
 name: Deploy Dashboard to GitHub Pages
 
 on:
-  push:
-    branches: ["main", "master"]
-    paths:
-      - 'static/**'
-      - 'website/**'
-      - '.github/workflows/pages.yml'
   workflow_dispatch:
-  discussion_comment:
-    types: [created, edited, deleted]
-
 permissions:
   contents: read
   pages: write
